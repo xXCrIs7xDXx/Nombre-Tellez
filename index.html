@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link rel="stylesheet" href="css/index.css">
+    <meta charset="UTF-8">
+    <title>Iniciales con CSS</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #222;
+        }
+
+        .contenedor {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 100vh;
+            background-color: red!important;
+        }
+
+        .cont {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 90%;
+            height: 90%;
+            background-color: yellow;
+        }
+
+        .cont1 {
+            background-color: red !important;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 98%;
+            height: 98%;
+        }
+
+        .caja-arriba {
+            position: relative; left:100px;
+            width: 80px;
+            height: 400px;
+            background-color: #fff;
+        }
+
+        .caja-abajo {
+            position: relative; right:100px; top: -200px;
+            width: 80px;
+            height: 400px;
+            background-color: #fff;
+        }
+
+        .caja-izquierda {
+            position: relative; top:-90px; left: 40px; 
+            transform: rotate(45deg);
+            width: 200px;
+            height: 100px;
+        }
+
+        .caja-derecha {
+            position: relative; top:-90px; left: -40px;
+            transform: rotate(-45deg);
+            width: 200px;
+            height: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contenedor">
+        <div class="cont">
+            <div class="cont1">
+                <div class="caja caja-arriba"></div>
+                <div class="caja caja-izquierda"></div>
+                <div class="caja caja-derecha"></div>
+                <div class="caja caja-abajo"></div>
+            </div>
+
+        </div>
+
+    </div>
+</body>
+
+</html>
